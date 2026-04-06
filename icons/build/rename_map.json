@@ -1,0 +1,184 @@
+[
+  {
+    "old_file": "arrows-clockwise.svg",
+    "new_file": "arrows-clockwise.svg",
+    "old_path": "./icons\\arrows-clockwise.svg",
+    "new_path": "./icons\\arrows-clockwise.svg",
+    "name": "arrows-clockwise"
+  },
+  {
+    "old_file": "arrows-out-cardinal.svg",
+    "new_file": "arrows-out-cardinal.svg",
+    "old_path": "./icons\\arrows-out-cardinal.svg",
+    "new_path": "./icons\\arrows-out-cardinal.svg",
+    "name": "arrows-out-cardinal"
+  },
+  {
+    "old_file": "caret-down.svg",
+    "new_file": "caret-down.svg",
+    "old_path": "./icons\\caret-down.svg",
+    "new_path": "./icons\\caret-down.svg",
+    "name": "caret-down"
+  },
+  {
+    "old_file": "caret-right.svg",
+    "new_file": "caret-right.svg",
+    "old_path": "./icons\\caret-right.svg",
+    "new_path": "./icons\\caret-right.svg",
+    "name": "caret-right"
+  },
+  {
+    "old_file": "code.svg",
+    "new_file": "code.svg",
+    "old_path": "./icons\\code.svg",
+    "new_path": "./icons\\code.svg",
+    "name": "code"
+  },
+  {
+    "old_file": "copy.svg",
+    "new_file": "copy.svg",
+    "old_path": "./icons\\copy.svg",
+    "new_path": "./icons\\copy.svg",
+    "name": "copy"
+  },
+  {
+    "old_file": "cube.svg",
+    "new_file": "cube.svg",
+    "old_path": "./icons\\cube.svg",
+    "new_path": "./icons\\cube.svg",
+    "name": "cube"
+  },
+  {
+    "old_file": "cursor.svg",
+    "new_file": "cursor.svg",
+    "old_path": "./icons\\cursor.svg",
+    "new_path": "./icons\\cursor.svg",
+    "name": "cursor"
+  },
+  {
+    "old_file": "deployed-code.svg",
+    "new_file": "deployed-code.svg",
+    "old_path": "./icons\\deployed-code.svg",
+    "new_path": "./icons\\deployed-code.svg",
+    "name": "deployed-code"
+  },
+  {
+    "old_file": "floppy-disk.svg",
+    "new_file": "floppy-disk.svg",
+    "old_path": "./icons\\floppy-disk.svg",
+    "new_path": "./icons\\floppy-disk.svg",
+    "name": "floppy-disk"
+  },
+  {
+    "old_file": "folder.svg",
+    "new_file": "folder.svg",
+    "old_path": "./icons\\folder.svg",
+    "new_path": "./icons\\folder.svg",
+    "name": "folder"
+  },
+  {
+    "old_file": "list-magnifying-glass.svg",
+    "new_file": "list-magnifying-glass.svg",
+    "old_path": "./icons\\list-magnifying-glass.svg",
+    "new_path": "./icons\\list-magnifying-glass.svg",
+    "name": "list-magnifying-glass"
+  },
+  {
+    "old_file": "list.svg",
+    "new_file": "list.svg",
+    "old_path": "./icons\\list.svg",
+    "new_path": "./icons\\list.svg",
+    "name": "list"
+  },
+  {
+    "old_file": "minus.svg",
+    "new_file": "minus.svg",
+    "old_path": "./icons\\minus.svg",
+    "new_path": "./icons\\minus.svg",
+    "name": "minus"
+  },
+  {
+    "old_file": "pause.svg",
+    "new_file": "pause.svg",
+    "old_path": "./icons\\pause.svg",
+    "new_path": "./icons\\pause.svg",
+    "name": "pause"
+  },
+  {
+    "old_file": "play.svg",
+    "new_file": "play.svg",
+    "old_path": "./icons\\play.svg",
+    "new_path": "./icons\\play.svg",
+    "name": "play"
+  },
+  {
+    "old_file": "plus.svg",
+    "new_file": "plus.svg",
+    "old_path": "./icons\\plus.svg",
+    "new_path": "./icons\\plus.svg",
+    "name": "plus"
+  },
+  {
+    "old_file": "scaling.svg",
+    "new_file": "scaling.svg",
+    "old_path": "./icons\\scaling.svg",
+    "new_path": "./icons\\scaling.svg",
+    "name": "scaling"
+  },
+  {
+    "old_file": "script.svg",
+    "new_file": "script.svg",
+    "old_path": "./icons\\script.svg",
+    "new_path": "./icons\\script.svg",
+    "name": "script"
+  },
+  {
+    "old_file": "settings.svg",
+    "new_file": "settings.svg",
+    "old_path": "./icons\\settings.svg",
+    "new_path": "./icons\\settings.svg",
+    "name": "settings"
+  },
+  {
+    "old_file": "sliders.svg",
+    "new_file": "sliders.svg",
+    "old_path": "./icons\\sliders.svg",
+    "new_path": "./icons\\sliders.svg",
+    "name": "sliders"
+  },
+  {
+    "old_file": "square.svg",
+    "new_file": "square.svg",
+    "old_path": "./icons\\square.svg",
+    "new_path": "./icons\\square.svg",
+    "name": "square"
+  },
+  {
+    "old_file": "stop.svg",
+    "new_file": "stop.svg",
+    "old_path": "./icons\\stop.svg",
+    "new_path": "./icons\\stop.svg",
+    "name": "stop"
+  },
+  {
+    "old_file": "trash.svg",
+    "new_file": "trash.svg",
+    "old_path": "./icons\\trash.svg",
+    "new_path": "./icons\\trash.svg",
+    "name": "trash"
+  },
+  {
+    "old_file": "warning.svg",
+    "new_file": "warning.svg",
+    "old_path": "./icons\\warning.svg",
+    "new_path": "./icons\\warning.svg",
+    "name": "warning"
+  },
+  {
+    "old_file": "x.svg",
+    "new_file": "x.svg",
+    "old_path": "./icons\\x.svg",
+    "new_path": "./icons\\x.svg",
+    "name": "x"
+  }
+]

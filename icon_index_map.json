@@ -1,0 +1,574 @@
+[
+  {
+    "name": "arrows-clockwise",
+    "selection_id": 0,
+    "selection_order": 1,
+    "codepoint": 57345,
+    "codepoint_hex": "U+E001",
+    "mtsdf_index": 3,
+    "glyph_advance": 1,
+    "has_atlas": true,
+    "atlasBounds": {
+      "left": 45.5,
+      "bottom": 39.5,
+      "right": 89.5,
+      "top": 82.5
+    },
+    "planeBounds": {
+      "left": 0.041666666666666664,
+      "bottom": -0.11458333333333333,
+      "right": 0.9583333333333333,
+      "top": 0.78125
+    }
+  },
+  {
+    "name": "arrows-out-cardinal",
+    "selection_id": 1,
+    "selection_order": 2,
+    "codepoint": 57346,
+    "codepoint_hex": "U+E002",
+    "mtsdf_index": 4,
+    "glyph_advance": 1,
+    "has_atlas": true,
+    "atlasBounds": {
+      "left": 57.5,
+      "bottom": 185.5,
+      "right": 107.5,
+      "top": 235.5
+    },
+    "planeBounds": {
+      "left": -0.020833333333333405,
+      "bottom": -0.19791666666666669,
+      "right": 1.0208333333333333,
+      "top": 0.8437499999999999
+    }
+  },
+  {
+    "name": "caret-down",
+    "selection_id": 2,
+    "selection_order": 3,
+    "codepoint": 57347,
+    "codepoint_hex": "U+E003",
+    "mtsdf_index": 5,
+    "glyph_advance": 1,
+    "has_atlas": true,
+    "atlasBounds": {
+      "left": 189.5,
+      "bottom": 44.5,
+      "right": 230.5,
+      "top": 70.5
+    },
+    "planeBounds": {
+      "left": 0.07291666666666667,
+      "bottom": 0.03125,
+      "right": 0.9270833333333333,
+      "top": 0.5729166666666666
+    }
+  },
+  {
+    "name": "caret-right",
+    "selection_id": 3,
+    "selection_order": 4,
+    "codepoint": 57348,
+    "codepoint_hex": "U+E004",
+    "mtsdf_index": 6,
+    "glyph_advance": 1,
+    "has_atlas": true,
+    "atlasBounds": {
+      "left": 162.5,
+      "bottom": 41.5,
+      "right": 188.5,
+      "top": 82.5
+    },
+    "planeBounds": {
+      "left": 0.26090494791666674,
+      "bottom": -0.09375,
+      "right": 0.8025716145833333,
+      "top": 0.7604166666666666
+    }
+  },
+  {
+    "name": "code",
+    "selection_id": 4,
+    "selection_order": 5,
+    "codepoint": 57349,
+    "codepoint_hex": "U+E005",
+    "mtsdf_index": 7,
+    "glyph_advance": 1,
+    "has_atlas": true,
+    "atlasBounds": {
+      "left": 45.5,
+      "bottom": 83.5,
+      "right": 98.5,
+      "top": 127.5
+    },
+    "planeBounds": {
+      "left": -0.052083333333333405,
+      "bottom": -0.13541666666666669,
+      "right": 1.0520833333333333,
+      "top": 0.7812499999999999
+    }
+  },
+  {
+    "name": "copy",
+    "selection_id": 5,
+    "selection_order": 6,
+    "codepoint": 57350,
+    "codepoint_hex": "U+E006",
+    "mtsdf_index": 8,
+    "glyph_advance": 1,
+    "has_atlas": true,
+    "atlasBounds": {
+      "left": 99.5,
+      "bottom": 83.5,
+      "right": 143.5,
+      "top": 127.5
+    },
+    "planeBounds": {
+      "left": 0.041666666666666664,
+      "bottom": -0.13541666666666669,
+      "right": 0.9583333333333333,
+      "top": 0.7812499999999999
+    }
+  },
+  {
+    "name": "cube",
+    "selection_id": 6,
+    "selection_order": 7,
+    "codepoint": 57351,
+    "codepoint_hex": "U+E007",
+    "mtsdf_index": 9,
+    "glyph_advance": 1,
+    "has_atlas": true,
+    "atlasBounds": {
+      "left": 108.5,
+      "bottom": 185.5,
+      "right": 155.5,
+      "top": 235.5
+    },
+    "planeBounds": {
+      "left": 0.01041666666666667,
+      "bottom": -0.19791666666666669,
+      "right": 0.9895833333333333,
+      "top": 0.8437499999999999
+    }
+  },
+  {
+    "name": "cursor",
+    "selection_id": 7,
+    "selection_order": 8,
+    "codepoint": 57352,
+    "codepoint_hex": "U+E008",
+    "mtsdf_index": 10,
+    "glyph_advance": 1,
+    "has_atlas": true,
+    "atlasBounds": {
+      "left": 144.5,
+      "bottom": 83.5,
+      "right": 188.5,
+      "top": 127.5
+    },
+    "planeBounds": {
+      "left": 0.041666666666666664,
+      "bottom": -0.13541666666666669,
+      "right": 0.9583333333333333,
+      "top": 0.7812499999999999
+    }
+  },
+  {
+    "name": "deployed-code",
+    "selection_id": 8,
+    "selection_order": 9,
+    "codepoint": 57353,
+    "codepoint_hex": "U+E009",
+    "mtsdf_index": 11,
+    "glyph_advance": 1,
+    "has_atlas": true,
+    "atlasBounds": {
+      "left": 156.5,
+      "bottom": 186.5,
+      "right": 200.5,
+      "top": 235.5
+    },
+    "planeBounds": {
+      "left": 0.04166666666666667,
+      "bottom": 0.8229166666666666,
+      "right": 0.9583333333333333,
+      "top": 1.84375
+    }
+  },
+  {
+    "name": "floppy-disk",
+    "selection_id": 9,
+    "selection_order": 10,
+    "codepoint": 57354,
+    "codepoint_hex": "U+E00A",
+    "mtsdf_index": 12,
+    "glyph_advance": 1,
+    "has_atlas": true,
+    "atlasBounds": {
+      "left": 0.5,
+      "bottom": 38.5,
+      "right": 44.5,
+      "top": 82.5
+    },
+    "planeBounds": {
+      "left": 0.041666666666666664,
+      "bottom": -0.13541666666666669,
+      "right": 0.9583333333333333,
+      "top": 0.7812499999999999
+    }
+  },
+  {
+    "name": "folder",
+    "selection_id": 10,
+    "selection_order": 11,
+    "codepoint": 57355,
+    "codepoint_hex": "U+E00B",
+    "mtsdf_index": 13,
+    "glyph_advance": 1,
+    "has_atlas": true,
+    "atlasBounds": {
+      "left": 112.5,
+      "bottom": 41.5,
+      "right": 161.5,
+      "top": 82.5
+    },
+    "planeBounds": {
+      "left": -0.010416666666666735,
+      "bottom": 0.90625,
+      "right": 1.0104166666666665,
+      "top": 1.7604166666666665
+    }
+  },
+  {
+    "name": "list",
+    "selection_id": 11,
+    "selection_order": 12,
+    "codepoint": 57356,
+    "codepoint_hex": "U+E00C",
+    "mtsdf_index": 14,
+    "glyph_advance": 1,
+    "has_atlas": true,
+    "atlasBounds": {
+      "left": 118.5,
+      "bottom": 2.5,
+      "right": 162.5,
+      "top": 37.5
+    },
+    "planeBounds": {
+      "left": 0.041666666666666664,
+      "bottom": -0.03125,
+      "right": 0.9583333333333333,
+      "top": 0.6979166666666666
+    }
+  },
+  {
+    "name": "list-magnifying-glass",
+    "selection_id": 12,
+    "selection_order": 13,
+    "codepoint": 57357,
+    "codepoint_hex": "U+E00D",
+    "mtsdf_index": 15,
+    "glyph_advance": 1,
+    "has_atlas": true,
+    "atlasBounds": {
+      "left": 70.5,
+      "bottom": 2.5,
+      "right": 117.5,
+      "top": 37.5
+    },
+    "planeBounds": {
+      "left": 0.041666666666666664,
+      "bottom": -0.03125,
+      "right": 1.0208333333333333,
+      "top": 0.6979166666666666
+    }
+  },
+  {
+    "name": "minus",
+    "selection_id": 13,
+    "selection_order": 14,
+    "codepoint": 57358,
+    "codepoint_hex": "U+E00E",
+    "mtsdf_index": 16,
+    "glyph_advance": 1,
+    "has_atlas": true,
+    "atlasBounds": {
+      "left": 189.5,
+      "bottom": 71.5,
+      "right": 233.5,
+      "top": 82.5
+    },
+    "planeBounds": {
+      "left": 0.041666666666666664,
+      "bottom": 0.21875,
+      "right": 0.9583333333333333,
+      "top": 0.44791666666666663
+    }
+  },
+  {
+    "name": "pause",
+    "selection_id": 14,
+    "selection_order": 15,
+    "codepoint": 57359,
+    "codepoint_hex": "U+E00F",
+    "mtsdf_index": 17,
+    "glyph_advance": 1,
+    "has_atlas": true,
+    "atlasBounds": {
+      "left": 32.5,
+      "bottom": 0.5,
+      "right": 69.5,
+      "top": 37.5
+    },
+    "planeBounds": {
+      "left": 0.11458333333333334,
+      "bottom": 0.9479166666666666,
+      "right": 0.8854166666666666,
+      "top": 1.71875
+    }
+  },
+  {
+    "name": "play",
+    "selection_id": 15,
+    "selection_order": 16,
+    "codepoint": 57360,
+    "codepoint_hex": "U+E010",
+    "mtsdf_index": 18,
+    "glyph_advance": 1,
+    "has_atlas": true,
+    "atlasBounds": {
+      "left": 0.5,
+      "bottom": 0.5,
+      "right": 31.5,
+      "top": 37.5
+    },
+    "planeBounds": {
+      "left": 0.23958333333333337,
+      "bottom": 0.9479166666666666,
+      "right": 0.8854166666666667,
+      "top": 1.71875
+    }
+  },
+  {
+    "name": "plus",
+    "selection_id": 16,
+    "selection_order": 17,
+    "codepoint": 57361,
+    "codepoint_hex": "U+E011",
+    "mtsdf_index": 19,
+    "glyph_advance": 1,
+    "has_atlas": true,
+    "atlasBounds": {
+      "left": 0.5,
+      "bottom": 83.5,
+      "right": 44.5,
+      "top": 127.5
+    },
+    "planeBounds": {
+      "left": 0.041666666666666664,
+      "bottom": -0.13541666666666669,
+      "right": 0.9583333333333333,
+      "top": 0.7812499999999999
+    }
+  },
+  {
+    "name": "scaling",
+    "selection_id": 17,
+    "selection_order": 18,
+    "codepoint": 57362,
+    "codepoint_hex": "U+E012",
+    "mtsdf_index": 20,
+    "glyph_advance": 1,
+    "has_atlas": true,
+    "atlasBounds": {
+      "left": 0.5,
+      "bottom": 178.5,
+      "right": 56.5,
+      "top": 235.5
+    },
+    "planeBounds": {
+      "left": -0.0833333333333334,
+      "bottom": -0.26041666666666663,
+      "right": 1.0833333333333333,
+      "top": 0.9270833333333333
+    }
+  },
+  {
+    "name": "script",
+    "selection_id": 18,
+    "selection_order": 19,
+    "codepoint": 57363,
+    "codepoint_hex": "U+E013",
+    "mtsdf_index": 21,
+    "glyph_advance": 1,
+    "has_atlas": true,
+    "atlasBounds": {
+      "left": 0.5,
+      "bottom": 128.5,
+      "right": 49.5,
+      "top": 177.5
+    },
+    "planeBounds": {
+      "left": -0.010416666666666735,
+      "bottom": 0.8229166666666666,
+      "right": 1.0104166666666665,
+      "top": 1.84375
+    }
+  },
+  {
+    "name": "settings",
+    "selection_id": 19,
+    "selection_order": 20,
+    "codepoint": 57364,
+    "codepoint_hex": "U+E014",
+    "mtsdf_index": 22,
+    "glyph_advance": 1,
+    "has_atlas": true,
+    "atlasBounds": {
+      "left": 50.5,
+      "bottom": 128.5,
+      "right": 99.5,
+      "top": 177.5
+    },
+    "planeBounds": {
+      "left": -0.010416666666666735,
+      "bottom": 0.8229166666666666,
+      "right": 1.0104166666666665,
+      "top": 1.84375
+    }
+  },
+  {
+    "name": "sliders",
+    "selection_id": 20,
+    "selection_order": 21,
+    "codepoint": 57365,
+    "codepoint_hex": "U+E015",
+    "mtsdf_index": 23,
+    "glyph_advance": 1,
+    "has_atlas": true,
+    "atlasBounds": {
+      "left": 163.5,
+      "bottom": 16.5,
+      "right": 212.5,
+      "top": 37.5
+    },
+    "planeBounds": {
+      "left": -0.010416666666666735,
+      "bottom": 1.1145833333333335,
+      "right": 1.0104166666666665,
+      "top": 1.5520833333333335
+    }
+  },
+  {
+    "name": "square",
+    "selection_id": 21,
+    "selection_order": 22,
+    "codepoint": 57366,
+    "codepoint_hex": "U+E016",
+    "mtsdf_index": 24,
+    "glyph_advance": 1,
+    "has_atlas": true,
+    "atlasBounds": {
+      "left": 189.5,
+      "bottom": 83.5,
+      "right": 233.5,
+      "top": 127.5
+    },
+    "planeBounds": {
+      "left": 0.041666666666666664,
+      "bottom": -0.13541666666666669,
+      "right": 0.9583333333333333,
+      "top": 0.7812499999999999
+    }
+  },
+  {
+    "name": "stop",
+    "selection_id": 22,
+    "selection_order": 23,
+    "codepoint": 57367,
+    "codepoint_hex": "U+E017",
+    "mtsdf_index": 25,
+    "glyph_advance": 1,
+    "has_atlas": true,
+    "atlasBounds": {
+      "left": 201.5,
+      "bottom": 202.5,
+      "right": 233.5,
+      "top": 235.5
+    },
+    "planeBounds": {
+      "left": 0.16666666666666669,
+      "bottom": 0.9895833333333333,
+      "right": 0.8333333333333333,
+      "top": 1.6770833333333333
+    }
+  },
+  {
+    "name": "trash",
+    "selection_id": 23,
+    "selection_order": 24,
+    "codepoint": 57368,
+    "codepoint_hex": "U+E018",
+    "mtsdf_index": 26,
+    "glyph_advance": 1,
+    "has_atlas": true,
+    "atlasBounds": {
+      "left": 100.5,
+      "bottom": 130.5,
+      "right": 144.5,
+      "top": 177.5
+    },
+    "planeBounds": {
+      "left": 0.041666666666666664,
+      "bottom": -0.13541666666666669,
+      "right": 0.9583333333333333,
+      "top": 0.8437499999999999
+    }
+  },
+  {
+    "name": "warning",
+    "selection_id": 24,
+    "selection_order": 25,
+    "codepoint": 57369,
+    "codepoint_hex": "U+E019",
+    "mtsdf_index": 27,
+    "glyph_advance": 1,
+    "has_atlas": true,
+    "atlasBounds": {
+      "left": 145.5,
+      "bottom": 131.5,
+      "right": 195.5,
+      "top": 177.5
+    },
+    "planeBounds": {
+      "left": -0.020833333333333405,
+      "bottom": -0.13541666666666669,
+      "right": 1.0208333333333333,
+      "top": 0.8229166666666666
+    }
+  },
+  {
+    "name": "x",
+    "selection_id": 25,
+    "selection_order": 26,
+    "codepoint": 57370,
+    "codepoint_hex": "U+E01A",
+    "mtsdf_index": 28,
+    "glyph_advance": 1,
+    "has_atlas": true,
+    "atlasBounds": {
+      "left": 196.5,
+      "bottom": 139.5,
+      "right": 234.5,
+      "top": 177.5
+    },
+    "planeBounds": {
+      "left": 0.10514322916666667,
+      "bottom": -0.07291666666666666,
+      "right": 0.8968098958333333,
+      "top": 0.7187499999999999
+    }
+  }
+]
