@@ -77,6 +77,13 @@
     "name": "folder"
   },
   {
+    "old_file": "k-script.svg",
+    "new_file": "k-script.svg",
+    "old_path": "./icons\\k-script.svg",
+    "new_path": "./icons\\k-script.svg",
+    "name": "k-script"
+  },
+  {
     "old_file": "list-magnifying-glass.svg",
     "new_file": "list-magnifying-glass.svg",
     "old_path": "./icons\\list-magnifying-glass.svg",

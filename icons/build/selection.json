@@ -334,6 +334,36 @@
     {
       "icon": {
         "paths": [
+          "M 15.908059,15.900001 H 12.694746 L 5.0252345,8.3406626 2.8122922,9.759424 v 6.140577 H 0.08400752 V 0.07194422 H 2.8122922 V 7.8751317 Q 3.7217207,7.1214146 4.6614632,6.3676976 5.6012057,5.6139807 6.5409483,4.8602638 L 12.391603,0.07194422 h 3.183 L 6.9956624,6.9662376 Z"
+        ],
+        "grid": 0,
+        "attrs": [
+          {}
+        ],
+        "isMulticolor": false,
+        "isMulticolor2": false,
+        "tags": [
+          "k-script"
+        ]
+      },
+      "attrs": [
+        {}
+      ],
+      "properties": {
+        "id": 11,
+        "order": 12,
+        "name": "k-script",
+        "code": 57356,
+        "ligatures": "k-script",
+        "prevSize": 16
+      },
+      "setIdx": 0,
+      "setId": 0,
+      "iconIdx": 11
+    },
+    {
+      "icon": {
+        "paths": [
           "M222,128a6,6,0,0,1-6,6H40a6,6,0,0,1,0-12H216A6,6,0,0,1,222,128ZM40,70H216a6,6,0,0,0,0-12H40a6,6,0,0,0,0,12ZM216,186H40a6,6,0,0,0,0,12H216a6,6,0,0,0,0-12Z"
         ],
         "grid": 0,
@@ -350,16 +380,16 @@
         {}
       ],
       "properties": {
-        "id": 11,
-        "order": 12,
+        "id": 12,
+        "order": 13,
         "name": "list",
-        "code": 57356,
+        "code": 57357,
         "ligatures": "list",
         "prevSize": 256
       },
       "setIdx": 0,
       "setId": 0,
-      "iconIdx": 11
+      "iconIdx": 12
     },
     {
       "icon": {
@@ -380,16 +410,16 @@
         {}
       ],
       "properties": {
-        "id": 12,
-        "order": 13,
+        "id": 13,
+        "order": 14,
         "name": "list-magnifying-glass",
-        "code": 57357,
+        "code": 57358,
         "ligatures": "list-magnifying-glass",
         "prevSize": 256
       },
       "setIdx": 0,
       "setId": 0,
-      "iconIdx": 12
+      "iconIdx": 13
     },
     {
       "icon": {
@@ -410,16 +440,16 @@
         {}
       ],
       "properties": {
-        "id": 13,
-        "order": 14,
+        "id": 14,
+        "order": 15,
         "name": "minus",
-        "code": 57358,
+        "code": 57359,
         "ligatures": "minus",
         "prevSize": 256
       },
       "setIdx": 0,
       "setId": 0,
-      "iconIdx": 13
+      "iconIdx": 14
     },
     {
       "icon": {
@@ -440,16 +470,16 @@
         {}
       ],
       "properties": {
-        "id": 14,
-        "order": 15,
+        "id": 15,
+        "order": 16,
         "name": "pause",
-        "code": 57359,
+        "code": 57360,
         "ligatures": "pause",
         "prevSize": 960
       },
       "setIdx": 0,
       "setId": 0,
-      "iconIdx": 14
+      "iconIdx": 15
     },
     {
       "icon": {
@@ -470,16 +500,16 @@
         {}
       ],
       "properties": {
-        "id": 15,
-        "order": 16,
+        "id": 16,
+        "order": 17,
         "name": "play",
-        "code": 57360,
+        "code": 57361,
         "ligatures": "play",
         "prevSize": 960
       },
       "setIdx": 0,
       "setId": 0,
-      "iconIdx": 15
+      "iconIdx": 16
     },
     {
       "icon": {
@@ -500,16 +530,16 @@
         {}
       ],
       "properties": {
-        "id": 16,
-        "order": 17,
+        "id": 17,
+        "order": 18,
         "name": "plus",
-        "code": 57361,
+        "code": 57362,
         "ligatures": "plus",
         "prevSize": 256
       },
       "setIdx": 0,
       "setId": 0,
-      "iconIdx": 16
+      "iconIdx": 17
     },
     {
       "icon": {
@@ -539,16 +569,16 @@
         {}
       ],
       "properties": {
-        "id": 17,
-        "order": 18,
+        "id": 18,
+        "order": 19,
         "name": "scaling",
-        "code": 57362,
+        "code": 57363,
         "ligatures": "scaling",
         "prevSize": 763
       },
       "setIdx": 0,
       "setId": 0,
-      "iconIdx": 17
+      "iconIdx": 18
     },
     {
       "icon": {
@@ -569,16 +599,16 @@
         {}
       ],
       "properties": {
-        "id": 18,
-        "order": 19,
+        "id": 19,
+        "order": 20,
         "name": "script",
-        "code": 57363,
+        "code": 57364,
         "ligatures": "script",
         "prevSize": 960
       },
       "setIdx": 0,
       "setId": 0,
-      "iconIdx": 18
+      "iconIdx": 19
     },
     {
       "icon": {
@@ -599,16 +629,16 @@
         {}
       ],
       "properties": {
-        "id": 19,
-        "order": 20,
+        "id": 20,
+        "order": 21,
         "name": "settings",
-        "code": 57364,
+        "code": 57365,
         "ligatures": "settings",
         "prevSize": 960
       },
       "setIdx": 0,
       "setId": 0,
-      "iconIdx": 19
+      "iconIdx": 20
     },
     {
       "icon": {
@@ -629,16 +659,16 @@
         {}
       ],
       "properties": {
-        "id": 20,
-        "order": 21,
+        "id": 21,
+        "order": 22,
         "name": "sliders",
-        "code": 57365,
+        "code": 57366,
         "ligatures": "sliders",
         "prevSize": 960
       },
       "setIdx": 0,
       "setId": 0,
-      "iconIdx": 20
+      "iconIdx": 21
     },
     {
       "icon": {
@@ -659,16 +689,16 @@
         {}
       ],
       "properties": {
-        "id": 21,
-        "order": 22,
+        "id": 22,
+        "order": 23,
         "name": "square",
-        "code": 57366,
+        "code": 57367,
         "ligatures": "square",
         "prevSize": 256
       },
       "setIdx": 0,
       "setId": 0,
-      "iconIdx": 21
+      "iconIdx": 22
     },
     {
       "icon": {
@@ -689,16 +719,16 @@
         {}
       ],
       "properties": {
-        "id": 22,
-        "order": 23,
+        "id": 23,
+        "order": 24,
         "name": "stop",
-        "code": 57367,
+        "code": 57368,
         "ligatures": "stop",
         "prevSize": 960
       },
       "setIdx": 0,
       "setId": 0,
-      "iconIdx": 22
+      "iconIdx": 23
     },
     {
       "icon": {
@@ -719,16 +749,16 @@
         {}
       ],
       "properties": {
-        "id": 23,
-        "order": 24,
+        "id": 24,
+        "order": 25,
         "name": "trash",
-        "code": 57368,
+        "code": 57369,
         "ligatures": "trash",
         "prevSize": 256
       },
       "setIdx": 0,
       "setId": 0,
-      "iconIdx": 23
+      "iconIdx": 24
     },
     {
       "icon": {
@@ -749,16 +779,16 @@
         {}
       ],
       "properties": {
-        "id": 24,
-        "order": 25,
+        "id": 25,
+        "order": 26,
         "name": "warning",
-        "code": 57369,
+        "code": 57370,
         "ligatures": "warning",
         "prevSize": 256
       },
       "setIdx": 0,
       "setId": 0,
-      "iconIdx": 24
+      "iconIdx": 25
     },
     {
       "icon": {
@@ -779,16 +809,16 @@
         {}
       ],
       "properties": {
-        "id": 25,
-        "order": 26,
+        "id": 26,
+        "order": 27,
         "name": "x",
-        "code": 57370,
+        "code": 57371,
         "ligatures": "x",
         "prevSize": 256
       },
       "setIdx": 0,
       "setId": 0,
-      "iconIdx": 25
+      "iconIdx": 26
     }
   ],
   "height": 1024,
