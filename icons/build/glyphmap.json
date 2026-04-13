@@ -3,162 +3,180 @@
     "name": "arrows-clockwise",
     "codepoint": 57345,
     "codepoint_hex": "E001",
-    "svg": "D:\\workspace\\myicons\\icons\\arrows-clockwise.svg"
+    "svg": "C:\\Users\\wrench\\Desktop\\myicons\\icons\\arrows-clockwise.svg"
   },
   {
     "name": "arrows-out-cardinal",
     "codepoint": 57346,
     "codepoint_hex": "E002",
-    "svg": "D:\\workspace\\myicons\\icons\\arrows-out-cardinal.svg"
+    "svg": "C:\\Users\\wrench\\Desktop\\myicons\\icons\\arrows-out-cardinal.svg"
   },
   {
     "name": "caret-down",
     "codepoint": 57347,
     "codepoint_hex": "E003",
-    "svg": "D:\\workspace\\myicons\\icons\\caret-down.svg"
+    "svg": "C:\\Users\\wrench\\Desktop\\myicons\\icons\\caret-down.svg"
   },
   {
     "name": "caret-right",
     "codepoint": 57348,
     "codepoint_hex": "E004",
-    "svg": "D:\\workspace\\myicons\\icons\\caret-right.svg"
+    "svg": "C:\\Users\\wrench\\Desktop\\myicons\\icons\\caret-right.svg"
   },
   {
     "name": "code",
     "codepoint": 57349,
     "codepoint_hex": "E005",
-    "svg": "D:\\workspace\\myicons\\icons\\code.svg"
+    "svg": "C:\\Users\\wrench\\Desktop\\myicons\\icons\\code.svg"
   },
   {
     "name": "copy",
     "codepoint": 57350,
     "codepoint_hex": "E006",
-    "svg": "D:\\workspace\\myicons\\icons\\copy.svg"
+    "svg": "C:\\Users\\wrench\\Desktop\\myicons\\icons\\copy.svg"
   },
   {
     "name": "cube",
     "codepoint": 57351,
     "codepoint_hex": "E007",
-    "svg": "D:\\workspace\\myicons\\icons\\cube.svg"
+    "svg": "C:\\Users\\wrench\\Desktop\\myicons\\icons\\cube.svg"
   },
   {
     "name": "cursor",
     "codepoint": 57352,
     "codepoint_hex": "E008",
-    "svg": "D:\\workspace\\myicons\\icons\\cursor.svg"
+    "svg": "C:\\Users\\wrench\\Desktop\\myicons\\icons\\cursor.svg"
   },
   {
     "name": "deployed-code",
     "codepoint": 57353,
     "codepoint_hex": "E009",
-    "svg": "D:\\workspace\\myicons\\icons\\deployed-code.svg"
+    "svg": "C:\\Users\\wrench\\Desktop\\myicons\\icons\\deployed-code.svg"
   },
   {
     "name": "floppy-disk",
     "codepoint": 57354,
     "codepoint_hex": "E00A",
-    "svg": "D:\\workspace\\myicons\\icons\\floppy-disk.svg"
+    "svg": "C:\\Users\\wrench\\Desktop\\myicons\\icons\\floppy-disk.svg"
   },
   {
     "name": "folder",
     "codepoint": 57355,
     "codepoint_hex": "E00B",
-    "svg": "D:\\workspace\\myicons\\icons\\folder.svg"
+    "svg": "C:\\Users\\wrench\\Desktop\\myicons\\icons\\folder.svg"
+  },
+  {
+    "name": "globe",
+    "codepoint": 57356,
+    "codepoint_hex": "E00C",
+    "svg": "C:\\Users\\wrench\\Desktop\\myicons\\icons\\globe.svg"
+  },
+  {
+    "name": "hash",
+    "codepoint": 57357,
+    "codepoint_hex": "E00D",
+    "svg": "C:\\Users\\wrench\\Desktop\\myicons\\icons\\hash.svg"
   },
   {
     "name": "k-script",
-    "codepoint": 57356,
-    "codepoint_hex": "E00C",
-    "svg": "D:\\workspace\\myicons\\icons\\k-script.svg"
+    "codepoint": 57358,
+    "codepoint_hex": "E00E",
+    "svg": "C:\\Users\\wrench\\Desktop\\myicons\\icons\\k-script.svg"
   },
   {
     "name": "list",
-    "codepoint": 57357,
-    "codepoint_hex": "E00D",
-    "svg": "D:\\workspace\\myicons\\icons\\list.svg"
+    "codepoint": 57359,
+    "codepoint_hex": "E00F",
+    "svg": "C:\\Users\\wrench\\Desktop\\myicons\\icons\\list.svg"
   },
   {
     "name": "list-magnifying-glass",
-    "codepoint": 57358,
-    "codepoint_hex": "E00E",
-    "svg": "D:\\workspace\\myicons\\icons\\list-magnifying-glass.svg"
+    "codepoint": 57360,
+    "codepoint_hex": "E010",
+    "svg": "C:\\Users\\wrench\\Desktop\\myicons\\icons\\list-magnifying-glass.svg"
   },
   {
     "name": "minus",
-    "codepoint": 57359,
-    "codepoint_hex": "E00F",
-    "svg": "D:\\workspace\\myicons\\icons\\minus.svg"
+    "codepoint": 57361,
+    "codepoint_hex": "E011",
+    "svg": "C:\\Users\\wrench\\Desktop\\myicons\\icons\\minus.svg"
+  },
+  {
+    "name": "package",
+    "codepoint": 57362,
+    "codepoint_hex": "E012",
+    "svg": "C:\\Users\\wrench\\Desktop\\myicons\\icons\\package.svg"
   },
   {
     "name": "pause",
-    "codepoint": 57360,
-    "codepoint_hex": "E010",
-    "svg": "D:\\workspace\\myicons\\icons\\pause.svg"
+    "codepoint": 57363,
+    "codepoint_hex": "E013",
+    "svg": "C:\\Users\\wrench\\Desktop\\myicons\\icons\\pause.svg"
   },
   {
     "name": "play",
-    "codepoint": 57361,
-    "codepoint_hex": "E011",
-    "svg": "D:\\workspace\\myicons\\icons\\play.svg"
+    "codepoint": 57364,
+    "codepoint_hex": "E014",
+    "svg": "C:\\Users\\wrench\\Desktop\\myicons\\icons\\play.svg"
   },
   {
     "name": "plus",
-    "codepoint": 57362,
-    "codepoint_hex": "E012",
-    "svg": "D:\\workspace\\myicons\\icons\\plus.svg"
+    "codepoint": 57365,
+    "codepoint_hex": "E015",
+    "svg": "C:\\Users\\wrench\\Desktop\\myicons\\icons\\plus.svg"
   },
   {
     "name": "scaling",
-    "codepoint": 57363,
-    "codepoint_hex": "E013",
-    "svg": "D:\\workspace\\myicons\\icons\\scaling.svg"
+    "codepoint": 57366,
+    "codepoint_hex": "E016",
+    "svg": "C:\\Users\\wrench\\Desktop\\myicons\\icons\\scaling.svg"
   },
   {
     "name": "script",
-    "codepoint": 57364,
-    "codepoint_hex": "E014",
-    "svg": "D:\\workspace\\myicons\\icons\\script.svg"
+    "codepoint": 57367,
+    "codepoint_hex": "E017",
+    "svg": "C:\\Users\\wrench\\Desktop\\myicons\\icons\\script.svg"
   },
   {
     "name": "settings",
-    "codepoint": 57365,
-    "codepoint_hex": "E015",
-    "svg": "D:\\workspace\\myicons\\icons\\settings.svg"
+    "codepoint": 57368,
+    "codepoint_hex": "E018",
+    "svg": "C:\\Users\\wrench\\Desktop\\myicons\\icons\\settings.svg"
   },
   {
     "name": "sliders",
-    "codepoint": 57366,
-    "codepoint_hex": "E016",
-    "svg": "D:\\workspace\\myicons\\icons\\sliders.svg"
+    "codepoint": 57369,
+    "codepoint_hex": "E019",
+    "svg": "C:\\Users\\wrench\\Desktop\\myicons\\icons\\sliders.svg"
   },
   {
     "name": "square",
-    "codepoint": 57367,
-    "codepoint_hex": "E017",
-    "svg": "D:\\workspace\\myicons\\icons\\square.svg"
+    "codepoint": 57370,
+    "codepoint_hex": "E01A",
+    "svg": "C:\\Users\\wrench\\Desktop\\myicons\\icons\\square.svg"
   },
   {
     "name": "stop",
-    "codepoint": 57368,
-    "codepoint_hex": "E018",
-    "svg": "D:\\workspace\\myicons\\icons\\stop.svg"
+    "codepoint": 57371,
+    "codepoint_hex": "E01B",
+    "svg": "C:\\Users\\wrench\\Desktop\\myicons\\icons\\stop.svg"
   },
   {
     "name": "trash",
-    "codepoint": 57369,
-    "codepoint_hex": "E019",
-    "svg": "D:\\workspace\\myicons\\icons\\trash.svg"
+    "codepoint": 57372,
+    "codepoint_hex": "E01C",
+    "svg": "C:\\Users\\wrench\\Desktop\\myicons\\icons\\trash.svg"
   },
   {
     "name": "warning",
-    "codepoint": 57370,
-    "codepoint_hex": "E01A",
-    "svg": "D:\\workspace\\myicons\\icons\\warning.svg"
+    "codepoint": 57373,
+    "codepoint_hex": "E01D",
+    "svg": "C:\\Users\\wrench\\Desktop\\myicons\\icons\\warning.svg"
   },
   {
     "name": "x",
-    "codepoint": 57371,
-    "codepoint_hex": "E01B",
-    "svg": "D:\\workspace\\myicons\\icons\\x.svg"
+    "codepoint": 57374,
+    "codepoint_hex": "E01E",
+    "svg": "C:\\Users\\wrench\\Desktop\\myicons\\icons\\x.svg"
   }
 ]

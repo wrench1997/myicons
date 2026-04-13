@@ -77,6 +77,20 @@
     "name": "folder"
   },
   {
+    "old_file": "globe.svg",
+    "new_file": "globe.svg",
+    "old_path": "./icons\\globe.svg",
+    "new_path": "./icons\\globe.svg",
+    "name": "globe"
+  },
+  {
+    "old_file": "hash.svg",
+    "new_file": "hash.svg",
+    "old_path": "./icons\\hash.svg",
+    "new_path": "./icons\\hash.svg",
+    "name": "hash"
+  },
+  {
     "old_file": "k-script.svg",
     "new_file": "k-script.svg",
     "old_path": "./icons\\k-script.svg",
@@ -103,6 +117,13 @@
     "old_path": "./icons\\minus.svg",
     "new_path": "./icons\\minus.svg",
     "name": "minus"
+  },
+  {
+    "old_file": "package.svg",
+    "new_file": "package.svg",
+    "old_path": "./icons\\package.svg",
+    "new_path": "./icons\\package.svg",
+    "name": "package"
   },
   {
     "old_file": "pause.svg",
